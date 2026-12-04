@@ -320,13 +320,6 @@ function DashboardContent({
     }
   };
 
-  // 入力のリセット処理
-  const handleReset = () => {
-    setStartingSavingsInput("");
-    setHorseClubInputs({});
-    toast.message("入力をリセットしました");
-  };
-
   // ローディング中の場合
   if (isLoadingSettings) {
     return <Loader />;
@@ -341,15 +334,6 @@ function DashboardContent({
         href: "/settings",
         leftSection: <IconSettings size={16} />,
         variant: "light",
-      },
-    },
-    {
-      key: "reset",
-      label: "リセット",
-      buttonProps: {
-        variant: "light",
-        color: "gray",
-        onClick: handleReset,
       },
     },
     {
